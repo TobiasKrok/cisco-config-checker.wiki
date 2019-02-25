@@ -27,5 +27,5 @@ hostname
 ip
 ```
 Anything that is not `vlans[]` or `trunk[]` are treated as commands that must be present in the config for it to be valid. 
-In this example, `hostname` and `ip` is commands, and the progam will try to find these commands in the config. The program will search for lines in the config that __starts with__ the command entered in `tasks.txt`. if you have `hostname Tobias` in the config, the program will find it valid when it finds just `hostname`. This is because that the second parameter of the `hostname` command will always be different for every user, so using incomplete commands is sometimes the best way to ensure that everybody can use the task.
+In this example, `hostname` and `ip` is commands, and the progam will try to find these commands in the config. The program will search for lines in the config that __starts with__ the command entered in `tasks.txt`. if you have `hostname Tobias` in the config, the program will find it valid when it finds just `hostname`. However, if you have `hostname Tobias` in the task, the program will only find the config valid if it can find `hostname Tobias` This is because that the second parameter of the `hostname` command will always be different for every user, so using incomplete commands is sometimes the best way to ensure that everybody can use the task.
 
