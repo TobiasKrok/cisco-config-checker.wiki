@@ -15,10 +15,10 @@ Let's break it down.
 ## The Task keyword
 The `Task`keyword tells the program that a new task will start. Everything within the `{ }` is a property of that task. `Cisco Trunk` is the name. Anything after the `Task` keyword will be set as the name of the task.
 
-## Vlans
+## The Vlans Keyword
 `vlans[1,10,20]` specifies which VLANs are required for the config to be valid. In this example, VLAN 1, 10 and 20 is required, and the program will check if these are found in the config. If there are additional VLANS found in the config, but they are not listed in the `tasks.txt` file, the program will keep the vlan in its memory but it will not use it compare it to anything. The config requires each VLAN to be untagged on at least 1 port. 
 
-## Trunk
+## The Trunk Keyword
 `trunk[10,20]` specifies which VLANS that must be trunked on at least 1 port for the config to be valid. There is no requirement to which port a vlan must be trunked on. Same with `vlans[]`, unused trunked VLANS will just be kept in memory and not used. 
 
 ## Commands
