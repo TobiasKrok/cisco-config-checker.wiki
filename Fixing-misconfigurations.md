@@ -40,3 +40,15 @@ Switch(config-if)#switchport trunk allowed vlan <id>
 ## Config is missing untagged Vlans
 ### Vlan has not been untagged
 This means that at least one port has not been configured as an access port for this Vlan
+```
+Switch>enable
+Switch#conf t
+Switch(config)#int fa0/<port id>
+Switch(config-if)#switchport mode access
+Switch(config-if)#switchport access vlan <id>
+```
+## Config is missig commands
+### Command is missing from the config file
+There is no exact solution to this, as the command could be anything. The program will search for the command keyword, i.e `hostname` and check if its present. Now, `hostname` isn't a full command, `hostname Tobias` is a full one. However, the program will only check for `hostname`. 
+
+So, if you get this error, check the Cisco documentation and find the command you are looking for, and how to add it to the config.
