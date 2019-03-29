@@ -2,7 +2,7 @@ When you click "Compare Config", the program will provide you with a list of mis
 
 ## Vlans have not been configured properly
 ### Vlan is offline
-This means that the vlan has the `shutdown` keyword in its config. 
+This means that the Vlan has the `shutdown` keyword in its config. 
 ```
 Switch>enable
 Switch#conf t
@@ -10,7 +10,7 @@ Switch(config)#int vlan <vlan id>
 Switch(config-if)#no shut
 ```
 ### IP has not been set
-This means that vlan 1 does not have an IP adress.
+This means that Vlan 1 does not have an IP adress.
 ```
 Switch>enable
 Switch#conf t
@@ -21,7 +21,7 @@ Switch(config-if)#ip address <ip address> <netmask>
 
 
 ### Vlan is missing from the config file.
-This means that the vlan could not be found in the config file.
+This means that the Vlan could not be found in the config file.
 ```
 Switch>enable
 Switch#conf t
@@ -29,6 +29,7 @@ Switch(config)#int vlan <id>
 ```
 ## Config is missing trunked Vlans
 ### Vlan has not been trunked
+This means that at least one port has not been configured to trunk this Vlan
 ```
 Switch>enable
 Switch#conf t
@@ -36,3 +37,6 @@ Switch(config)#int fa0/<port id>
 Switch(config-if)#switchport mode trunk
 Switch(config-if)#switchport trunk allowed vlan <id>
 ```
+## Config is missing untagged Vlans
+### Vlan has not been untagged
+This means that at least one port has not been configured as an access port for this Vlan
