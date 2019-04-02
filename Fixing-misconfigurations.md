@@ -47,7 +47,7 @@ Switch(config)#int fa0/<port id>
 Switch(config-if)#switchport mode access
 Switch(config-if)#switchport access vlan <id>
 ```
-## Config is missig commands
+## Config is missing commands
 ### Command is missing from the config file
 There is no exact solution to this, as the command could be anything. The program will search for the command keyword, i.e `hostname` and check if its present. Now, `hostname` isn't a full command, `hostname Tobias` is a full one. However, the program will only check for `hostname`. 
 
